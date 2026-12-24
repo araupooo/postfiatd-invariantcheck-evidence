@@ -1,0 +1,8 @@
+$ git clone pack10 clone10
+$ cd clone10 && git rev-parse HEAD
+6bef2e51e2a00bfdb341e4b924b95be93dcc9f0e
+$ python3 evidence/2026-12-24-invariant/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 42/42 cases passed
+digest: 99637bfa51ca567d48e715a8f408fd8de76fb462dd8581031d88a42ecb296efa
+CLEAN CLONE PASS
