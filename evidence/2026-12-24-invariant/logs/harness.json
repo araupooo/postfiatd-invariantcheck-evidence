@@ -1,0 +1,219 @@
+{
+  "cases": [
+    {
+      "case": "registry_order_24",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "exact_result_codes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_negative_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_exceeds_specified_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_less_than_specified_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fee_at_initial_xrp_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "xrp_created_positive_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "xrp_net_mismatch_fee_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "xrp_destroy_equals_fee_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "account_root_deleted_no_privilege_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "must_delete_exactly_one",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "may_delete_zero_or_one_not_two",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "deleted_clean_leftover_enforced_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "deleted_clean_leftover_unenforced_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "xrp_balance_bounds_and_native",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "ledger_entry_type_mismatch_and_invalid_added",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "xrp_trustline_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "deepfreeze_without_freeze_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "transfers_frozen_enforced_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "transfers_frozen_unenforced_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "bad_offer_negative_or_xrp_xrp",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "zero_or_huge_escrow_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "new_account_root_rules",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "nftoken_page_core_checks",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "nftoken_page_link_deletion_gated",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "nftoken_count_mint_burn_only",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "clawback_single_and_nonnegative",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "mpt_privilege_gates",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permissioned_domain_credentials",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "pseudo_accounts_enforce_gate",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permissioned_dex_domain_required",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "amm_result_and_enforce_gates",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "unmodifiable_creation_deletion_ignored",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "loan_broker_negative_fails",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "loan_zero_payment_principal_zero",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "vault_single_and_enforce",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "framework_all_finalizers_run_no_shortcircuit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "framework_exception_maps_to_failure",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fail_mapping_first_failure_tec",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "fail_mapping_second_failure_tef",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "transactor_reset_fee_only_then_recheck",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "partial_mutation_discarded_on_tec_reset",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "99637bfa51ca567d48e715a8f408fd8de76fb462dd8581031d88a42ecb296efa",
+  "overall_pass": true,
+  "passed": 42,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 42
+}
